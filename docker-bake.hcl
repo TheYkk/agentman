@@ -22,13 +22,13 @@ variable "JAVA_VERSION"   { default = "21.0.12-tem" }
 variable "DUCKDB_VERSION" { default = "2.0.1" }
 variable "OPENCODE_VERSION" { default = "2.4.2" }
 variable "CLAUDE_CLI_VERSION"  { default = "2.1.332" }
-variable "PI_VERSION"       { default = "1.6.1" }
+variable "PI_VERSION"       { default = "1.7.0" }
 variable "OMP_VERSION"      { default = "19.2.1" }
 variable "CLOUDFLARED_VERSION" { default = "2026.11.2" }
 variable "GH_VERSION"       { default = "2.106.0" }
 variable "CADDY_VERSION"    { default = "2.11.9" }
 variable "EZA_VERSION"      { default = "0.23.5" }
-variable "BAT_VERSION"      { default = "0.26.1" }
+variable "BAT_VERSION"      { default = "0.27.0" }
 
 variable "USERNAME"      { default = "agent" }
 variable "USER_UID"      { default = "1000" }
