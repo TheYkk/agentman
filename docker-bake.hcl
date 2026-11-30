@@ -8,7 +8,7 @@ variable "IMAGE_TAG"     { default = "dev" }
 variable "PLATFORMS"     { default = "linux/amd64" }
 
 variable "DEBIAN_TAG"    { default = "trixie-slim" }
-variable "MISE_VERSION"     { default = "2026.11.14" }
+variable "MISE_VERSION"     { default = "2026.11.16" }
 variable "HERDR_VERSION"    { default = "0.9.5" }
 variable "RUSTUP_VERSION"   { default = "1.29.3" }
 variable "RUST_TOOLCHAIN"   { default = "1.100.1" }
@@ -23,7 +23,7 @@ variable "DUCKDB_VERSION" { default = "2.0.1" }
 variable "OPENCODE_VERSION" { default = "2.4.2" }
 variable "CLAUDE_CLI_VERSION"  { default = "2.1.332" }
 variable "PI_VERSION"       { default = "1.7.0" }
-variable "OMP_VERSION"      { default = "19.2.1" }
+variable "OMP_VERSION"      { default = "19.3.0" }
 variable "CLOUDFLARED_VERSION" { default = "2026.11.2" }
 variable "GH_VERSION"       { default = "2.106.0" }
 variable "CADDY_VERSION"    { default = "2.11.9" }
