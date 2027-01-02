@@ -8,7 +8,7 @@ variable "IMAGE_TAG"     { default = "dev" }
 variable "PLATFORMS"     { default = "linux/amd64" }
 
 variable "DEBIAN_TAG"    { default = "trixie-slim" }
-variable "MISE_VERSION"     { default = "2026.12.23" }
+variable "MISE_VERSION"     { default = "2027.1.1" }
 variable "HERDR_VERSION"    { default = "0.9.5" }
 variable "RUSTUP_VERSION"   { default = "1.29.4" }
 variable "RUST_TOOLCHAIN"   { default = "1.101.0" }
@@ -17,7 +17,7 @@ variable "BUN_VERSION"   { default = "1.5.0" }
 variable "NODE_VERSION"  { default = "22.24.0" }
 variable "UV_VERSION"    { default = "0.14.0" }
 variable "PYTHON_VERSION" { default = "3.13" }
-variable "SDKMAN_VERSION" { default = "5.24.1" }
+variable "SDKMAN_VERSION" { default = "5.24.2" }
 variable "JAVA_VERSION"   { default = "21.0.12-tem" }
 variable "DUCKDB_VERSION" { default = "2.0.1" }
 variable "OPENCODE_VERSION" { default = "2.7.0" }
